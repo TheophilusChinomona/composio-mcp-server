@@ -1,0 +1,32 @@
+{
+  "name": "composio-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server bridging Composio's 850+ toolkits to stdio-based agent frameworks like OpenClaw",
+  "type": "module",
+  "bin": {
+    "composio-mcp": "dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('dist/index.js', '755')\"",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "fastmcp": "^3.34.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["mcp", "composio", "social-media", "oauth", "agent-tools"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheophilusChinomona/composio-mcp-server.git"
+  },
+  "author": "Theophilus Chinomona"
+}
